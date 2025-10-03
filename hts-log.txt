@@ -1,0 +1,72 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 03 Oct 2025 11:26:15 at https://earth3dmap.com +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://earth3dmap.com -O1 "C:\My Web Sites\gg" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:26:47	Error: 	"Not Found" (404) at link https://earth3dmap.com/maps/wp-content/uploads/2018/08/loading-image-black.jpg (from https://earth3dmap.com/)
+11:28:33	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1775
+11:28:33	Warning: 	File has moved from https://earth3dmap.com/?p=1775 to https://earth3dmap.com/3d-globe/
+11:28:44	Warning: 	Moved Permanently for https://earth3dmap.com/?p=370
+11:28:44	Warning: 	File has moved from https://earth3dmap.com/?p=370 to https://earth3dmap.com/earth/
+11:28:49	Warning: 	Moved Permanently for https://earth3dmap.com/?p=249
+11:28:49	Warning: 	File has moved from https://earth3dmap.com/?p=249 to https://earth3dmap.com/earthquake-live-map/
+11:29:04	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1682
+11:29:04	Warning: 	File has moved from https://earth3dmap.com/?p=1682 to https://earth3dmap.com/kansas-city-3d-map/
+11:29:05	Warning: 	Moved Permanently for https://earth3dmap.com/?p=501
+11:29:05	Warning: 	File has moved from https://earth3dmap.com/?p=501 to https://earth3dmap.com/spain/
+11:29:05	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2521
+11:29:05	Warning: 	File has moved from https://earth3dmap.com/?p=2521 to https://earth3dmap.com/alaska-map-usa/
+11:29:06	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1298
+11:29:06	Warning: 	File has moved from https://earth3dmap.com/?p=1298 to https://earth3dmap.com/ukraine/
+11:29:08	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2505
+11:29:08	Warning: 	File has moved from https://earth3dmap.com/?p=2505 to https://earth3dmap.com/fire-live-map/
+11:29:13	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2238
+11:29:13	Warning: 	File has moved from https://earth3dmap.com/?p=2238 to https://earth3dmap.com/birds-eye-aerial-maps/
+11:29:14	Warning: 	Moved Permanently for https://earth3dmap.com/?p=476
+11:29:14	Warning: 	File has moved from https://earth3dmap.com/?p=476 to https://earth3dmap.com/mount-everest-3d-maps/
+11:29:14	Warning: 	Moved Permanently for https://earth3dmap.com/?p=621
+11:29:14	Warning: 	File has moved from https://earth3dmap.com/?p=621 to https://earth3dmap.com/worlds-top-25-largest-companies/
+11:29:15	Error: 	"Not Found" (404) at link https://earth3dmap.com/v3/wp-content/uploads/2018/08/loading-image-black.jpg (from https://earth3dmap.com/earthquakes-california/)
+11:29:15	Error: 	"Not Found" (404) at link https://earth3dmap.com/v3/wp-content/uploads/2018/08/please-wait-image-black.jpg (from https://earth3dmap.com/earthquakes-california/)
+11:29:15	Warning: 	Moved Permanently for https://earth3dmap.com/?p=655
+11:29:15	Warning: 	File has moved from https://earth3dmap.com/?p=655 to https://earth3dmap.com/earthquakes-california/
+11:29:15	Warning: 	Moved Permanently for https://earth3dmap.com/?p=666
+11:29:15	Warning: 	File has moved from https://earth3dmap.com/?p=666 to https://earth3dmap.com/earthquakes-peru/
+11:29:17	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1541
+11:29:17	Warning: 	File has moved from https://earth3dmap.com/?p=1541 to https://earth3dmap.com/new-york-3d-map/
+11:29:18	Warning: 	Moved Permanently for https://earth3dmap.com/?p=672
+11:29:18	Warning: 	File has moved from https://earth3dmap.com/?p=672 to https://earth3dmap.com/chrome-extension/
+11:29:18	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2451
+11:29:18	Warning: 	File has moved from https://earth3dmap.com/?p=2451 to https://earth3dmap.com/aerial-view-apple-park/
+11:29:19	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1391
+11:29:19	Warning: 	File has moved from https://earth3dmap.com/?p=1391 to https://earth3dmap.com/radiological-maps/
+11:29:20	Warning: 	Moved Permanently for https://earth3dmap.com/?p=535
+11:29:20	Warning: 	File has moved from https://earth3dmap.com/?p=535 to https://earth3dmap.com/for-development-purposes-only/
+11:29:22	Warning: 	Moved Permanently for https://earth3dmap.com/?p=346
+11:29:22	Warning: 	File has moved from https://earth3dmap.com/?p=346 to https://earth3dmap.com/privacy-policy/
+11:29:22	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2355
+11:29:22	Warning: 	File has moved from https://earth3dmap.com/?p=2355 to https://earth3dmap.com/map-greenland/
+11:29:30	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2419
+11:29:30	Warning: 	File has moved from https://earth3dmap.com/?p=2419 to https://earth3dmap.com/gulf-of-mexico-america/
+11:29:31	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2264
+11:29:31	Warning: 	File has moved from https://earth3dmap.com/?p=2264 to https://earth3dmap.com/earth-3d-maps-for-chrome/
+11:29:32	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2116
+11:29:32	Warning: 	File has moved from https://earth3dmap.com/?p=2116 to https://earth3dmap.com/los-alamos-manhattan-project-and-trinity-test-site/
+11:29:33	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1117
+11:29:33	Warning: 	File has moved from https://earth3dmap.com/?p=1117 to https://earth3dmap.com/political-map-of-the-world/
+11:29:35	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2217
+11:29:35	Warning: 	File has moved from https://earth3dmap.com/?p=2217 to https://earth3dmap.com/search-and-find-a-place-on-street-view/
+11:29:37	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2163
+11:29:37	Warning: 	File has moved from https://earth3dmap.com/?p=2163 to https://earth3dmap.com/francis-scott-key-bridge-baltimore-maryland-usa/
+11:29:43	Warning: 	Moved Permanently for https://earth3dmap.com/?p=2103
+11:29:43	Warning: 	File has moved from https://earth3dmap.com/?p=2103 to https://earth3dmap.com/earthquake-turkey/
+11:29:56	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1180
+11:29:56	Warning: 	File has moved from https://earth3dmap.com/?p=1180 to https://earth3dmap.com/coronavirus-in-usa-interactive-map-with-live-updates-2/
+11:29:56	Warning: 	Moved Permanently for https://earth3dmap.com/?p=1167
+11:29:56	Warning: 	File has moved from https://earth3dmap.com/?p=1167 to https://earth3dmap.com/coronavirus-in-usa-interactive-map-with-live-updates/
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 43 seconds : 454 links scanned, 421 files written (39598828 bytes overall) [21589069 bytes received at 96811 bytes/sec], 22835058 bytes transferred using HTTP compression in 265 files, ratio 19%, 17.4 requests per connection
+(3 errors, 58 warnings, 0 messages)
